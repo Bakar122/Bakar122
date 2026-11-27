@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Abubakr Ahmed
 
 ### Data Analytics | Financial Analytics | Business Intelligence
